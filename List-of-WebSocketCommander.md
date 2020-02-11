@@ -1,6 +1,7 @@
 Here is a list of WebSocketCommander used by FroxyNetwork:
 
-Unregistered messages: These messages will not be registered because they are used by the program
+Unregistered messages: These messages will not be registered because they are used by the program (in fact they are registered but not called)
+
 * **auth**:
     * Used by: ServerManager
     * Sent by: Servers
