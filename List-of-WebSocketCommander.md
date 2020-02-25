@@ -41,7 +41,7 @@ Unregistered messages: These messages will not be registered because they are us
     * Used by: FroxyBungee
     * Sent by: ServerManager
     * Description: Used when a new Server is registered, opened and loaded
-    * Params: <serverId | host | port | motd>
+    * Params: <serverId> <host> <port> <motd>
         * serverId: The id of the server
         * host: The host
         * port: The port
